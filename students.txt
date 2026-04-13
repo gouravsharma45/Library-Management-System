@@ -1,0 +1,2 @@
+STU1001|samit|admin123|0
+STU1002|samit|admin123|0
